@@ -3,15 +3,15 @@
     "name": "Giovanni Michele Giorgis",
     "label": "",
     "image": "",
-    "email": "giovanni.giorgis@ctta.igrothendieck.org",
-    "address": "103 Rue de Grenelle, 75007 Paris, France",
+    "email": "giovanni.giorgis@inf.ethz.ch",
+    "address": "CAB G 19.3, Universitätstrasse 6, 8092 Zürich, Switzerland",
     "url": "",
-    "summary": "I am a Research Associate at the Grothendieck Institute, working on the project \"Implementing Structural and Toposic Ideas into Artificial Intelligence\".",
+    "summary": "I am a PhD student at the SML Group, ETH Zurich, supervised by Prof. Fanny Yang.",
     "location": {
-      "address": "103 Rue de Grenelle",
-      "postalCode": "75007",
-      "city": "Paris",
-      "countryCode": "FR",
+      "address": "CAB G 19.3, Universitätstrasse 6",
+      "postalCode": "8092",
+      "city": "Zürich",
+      "countryCode": "CH",
       "region": ""
     },
     "profiles": [
@@ -29,11 +29,18 @@
   },
   "work": [
     {
+      "name": "ETH Zurich",
+      "position": "Research Associate, currently PhD student",
+      "startDate": "2025-09-01",
+      "endDate": "ongoing",
+      "summary": "Exploring the integration of structural and topos-theoretic methods into AI to advance abstraction, reasoning, and representation in machine learning."
+    },
+    {
       "name": "Grothendieck Institute",
       "position": "Research Associate",
       "url": "https://igrothendieck.org/en/",
-      "startDate": "2025-12-01",
-      "endDate": "ongoing",
+      "startDate": "2025-11-01",
+      "endDate": "2026-05-01",
       "summary": "Exploring the integration of structural and topos-theoretic methods into AI to advance abstraction, reasoning, and representation in machine learning."
     },{
       "name": "ETH Zurich",
