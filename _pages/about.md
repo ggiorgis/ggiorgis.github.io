@@ -2,16 +2,16 @@
 layout: about
 title: About
 permalink: /
-subtitle: Grothendieck Institute.
+subtitle: ETH Zurich.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Lagrange Mathematics and Computing Research Center</p>
-    <p>103 Rue de Grenelle</p>
-    <p>Paris, France </p>
+    <p>Universitätstrasse 6</p>
+    <p>8092 Zürich</p>
+    <p>Switzerland </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,15 +27,18 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a **Research Associate** at the [Grothendieck Institute](https://igrothendieck.org/en/), working on the project **"Implementing Structural and Toposic Ideas into Artificial Intelligence"**. My supervisor at the Grothendieck Institute is [Olivia Caramello](https://www.oliviacaramello.com/). I am also affiliated with, and regularly work at, the **Lagrange Mathematics and Computing Research Center**, where I spend most of my research time. There, I am supervised by [Laurent Lafforgue](https://www.laurentlafforgue.org/) and [Aurelian Sagnier](https://math.jhu.edu/~asagnie1/).
+I am a **PhD student** in the [Statistical Machine Learning Group](https://sml.inf.ethz.ch/) at the Department of Computer Science of **ETH Zurich**, under the supervision of [Prof. Fanny Yang](https://sml.inf.ethz.ch/group/fannyy/).
 
-My work aims to explore how tools from category theory, topos theory, and structural mathematics can enrich the foundations of machine learning and provide new ways to think about abstraction, reasoning, and representation.
+My research interests lie at the intersection of mathematics and machine learning, with a particular focus on the theoretical foundations of machine learning, interpretability, and trustworthy AI.
 
-I completed my Master’s degree in Mathematics at [ETH Zurich](https://ethz.ch/en.html), where I wrote my thesis at the [Chair for Mathematical Information Science](https://www.mins.ee.ethz.ch/index.html) under the supervision of [Helmut Bölcskei](https://www.mins.ee.ethz.ch/people/show/boelcskei).
+Previously, I was a **Research Associate** at the [Grothendieck Institute](https://igrothendieck.org/en/) and the Lagrange Mathematics and Computing Research Center in Paris, working under the supervision of [Olivia Caramello](https://www.oliviacaramello.com/), [Laurent Lafforgue](https://www.laurentlafforgue.org/), and [Aurelian Sagnier](https://math.jhu.edu/~asagnie1/). My research focused on exploring how category theory, topos theory, and structural mathematics could contribute to the foundations of artificial intelligence.
 
-Before that, I obtained my Bachelor’s degree in Mathematics at the **University of Turin**, completing my thesis under the supervision of [Susanna Terracini](https://sites.google.com/site/susannaterracini/). During my undergraduate studies, I was also an Honorary *Allievo* at the [Collegio Carlo Alberto](https://www.carloalberto.org/), where I earned a diploma in **Economics, Statistics, and Applied Mathematics**. Prior to my current position, I worked as a **Graduate Research Assistant** at the [KOF Lab](https://kof.ethz.ch/en/) at ETH Zurich. I was supervised by [Hans Gersbach](https://kof.ethz.ch/en/the-institute/people/person-detail.hansgersbach.html).
+I obtained my **Master’s degree in Mathematics** at [ETH Zurich](https://ethz.ch/en.html), where I wrote my thesis at the [Chair for Mathematical Information Science](https://www.mins.ee.ethz.ch/index.html) under the supervision of [Prof. Helmut Bölcskei](https://www.mins.ee.ethz.ch/people/show/boelcskei). During my time at ETH, I also worked as a Graduate Research Assistant at the [KOF Lab](https://kof.ethz.ch/en/) under the supervision of [Prof. Hans Gersbach](https://kof.ethz.ch/en/the-institute/people/person-detail.hansgersbach.html).
 
-My research interests lie at the intersection of mathematics and machine learning. I am fascinated by the fundamental questions of learning and intelligence, how systems represent structure, acquire knowledge, and reason about the world. I am motivated by the idea that deeper mathematical frameworks may provide new answers to these questions.
+Before that, I obtained my **Bachelor’s degree in Mathematics** at the University of Turin under the supervision of [Prof. Susanna Terracini](https://sites.google.com/site/susannaterracini/). Alongside my undergraduate studies, I was an Honorary *Allievo* at the [Collegio Carlo Alberto](https://www.carloalberto.org/), where I earned a diploma in Economics, Statistics, and Applied Mathematics.
 
-In general, I am a very curious person who really enjoys learning, discovering, and being challenged.
- 
+More broadly, I am fascinated by the fundamental questions of learning and intelligence, particularly how mathematical principles can help us understand representation, abstraction, and reasoning.
+
+I am a naturally curious person who enjoys learning, discovering new ideas, and being intellectually challenged.
+
+Reach out to know more about me, what I work on or even just to connect.
